@@ -1,0 +1,7 @@
+# Optional packages used by selected examples; install only as needed.
+numpy
+pandas
+openpyxl
+Pillow
+opencv-python
+easyocr
