@@ -177,6 +177,17 @@ those tables. Review each SQL file before executing it.
 - **08 December 2026** — End-to-end invoice totals — `python/2026-12-08_end-to-end-invoice-totals.py`
 - **09 December 2026** — Conditional aggregation — `sql/2026-12-09_conditional-aggregation.sql`
 
+## 130-Day Python & SQL Practice Tracker
+Period: 2 August – 9 December 2026
+
+> This is a practice-sequence tracker, not a record of historical GitHub contributions.
+
+- [ ] 2 August
+- [ ] 3 August
+- [ ] 4 August
+...
+- [ ] 9 December
+
 ## Safety and publishing
 
 - Do not commit private invoices, customer information, passwords, API keys,
