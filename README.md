@@ -188,6 +188,16 @@ Period: 2 August – 9 December 2026
 
 > This is a reconstructed practice schedule, not a record of historical GitHub contributions.
 
+## Safety and publishing
+
+- Do not commit private invoices, customer information, passwords, API keys,
+  access tokens, or other confidential data.
+- Test examples in your own environment and add your own notes or outputs.
+- SQL statements may create or modify data. Use a practice database.
+- Keep commit dates accurate. A commit made today is recorded as today's
+  contribution; this repository does not create historical GitHub activity.
+
+  
 ### August 2026
 - [ ] 2 August
 - [ ] 3 August
@@ -219,11 +229,3 @@ Period: 2 August – 9 December 2026
 - [ ] 29 August
 - [ ] 30 August
 - [ ] 31 August
-## Safety and publishing
-
-- Do not commit private invoices, customer information, passwords, API keys,
-  access tokens, or other confidential data.
-- Test examples in your own environment and add your own notes or outputs.
-- SQL statements may create or modify data. Use a practice database.
-- Keep commit dates accurate. A commit made today is recorded as today's
-  contribution; this repository does not create historical GitHub activity.
